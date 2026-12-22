@@ -14,11 +14,11 @@ x install qmassa
 
 ## Code insight
 
-Total: **9,258** lines of code across **34** files in the top 5 languages.
+Total: **9,261** lines of code across **34** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,171 | 178 | 1,487 | 24 |
+| Rust | 9,174 | 178 | 1,488 | 24 |
 | Toml | 87 | 0 | 9 | 4 |
 | Markdown | 0 | 535 | 241 | 6 |
 
@@ -30,22 +30,22 @@ Total: **9,258** lines of code across **34** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 113 · **Forks**: 9 · **Open issues**: 29 · **Contributors**: 10
+- **Stars**: 113 · **Forks**: 9 · **Open issues**: 29 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7 · **Open PRs**: 1 · **Closed issues**: 29 · **Open issues**: 0 · **Commits**: 337
+- **Releases**: 0 · **Merged PRs**: 8 · **Open PRs**: 0 · **Closed issues**: 29 · **Open issues**: 0 · **Commits**: 338
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 1 | 1 | 0 | 1 |
-| last60d | 2026-10-22 | 0 | 0 | 1 | 1 | 0 | 1 |
-| 90d | 2026-09-22 | 0 | 1 | 1 | 1 | 0 | 5 |
-| last180d | 2026-06-24 | 0 | 1 | 1 | 1 | 0 | 47 |
-| 360d | 2025-12-26 | 0 | 2 | 1 | 6 | 0 | 117 |
-| last720d | 2024-12-31 | 0 | 2 | 1 | 20 | 0 | 223 |
+| 30d | 2026-11-22 | 0 | 1 | 0 | 1 | 0 | 2 |
+| last60d | 2026-10-23 | 0 | 1 | 0 | 1 | 0 | 2 |
+| 90d | 2026-09-23 | 0 | 2 | 0 | 1 | 0 | 6 |
+| last180d | 2026-06-25 | 0 | 2 | 0 | 1 | 0 | 48 |
+| 360d | 2025-12-27 | 0 | 3 | 0 | 6 | 0 | 118 |
+| last720d | 2025-01-01 | 0 | 3 | 0 | 20 | 0 | 224 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for qmassa lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:14:35Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:19:10Z._
