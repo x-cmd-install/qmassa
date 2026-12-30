@@ -34,18 +34,18 @@ Total: **9,261** lines of code across **34** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 8 · **Open PRs**: 0 · **Closed issues**: 29 · **Open issues**: 0 · **Commits**: 338
+- **Releases**: 0 · **Merged PRs**: 8 · **Open PRs**: 1 · **Closed issues**: 29 · **Open issues**: 0 · **Commits**: 338
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 1 | 0 | 1 | 0 | 2 |
-| last60d | 2026-10-30 | 0 | 1 | 0 | 1 | 0 | 2 |
-| 90d | 2026-09-30 | 0 | 2 | 0 | 1 | 0 | 5 |
-| last180d | 2026-07-02 | 0 | 2 | 0 | 1 | 0 | 48 |
-| 360d | 2026-01-03 | 0 | 3 | 0 | 6 | 0 | 118 |
-| last720d | 2025-01-08 | 0 | 3 | 0 | 19 | 0 | 221 |
+| 30d | 2026-11-30 | 0 | 1 | 1 | 1 | 0 | 2 |
+| last60d | 2026-10-31 | 0 | 1 | 1 | 1 | 0 | 2 |
+| 90d | 2026-10-01 | 0 | 2 | 1 | 1 | 0 | 5 |
+| last180d | 2026-07-03 | 0 | 2 | 1 | 1 | 0 | 48 |
+| 360d | 2026-01-04 | 0 | 3 | 1 | 6 | 0 | 118 |
+| last720d | 2025-01-09 | 0 | 3 | 1 | 19 | 0 | 221 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for qmassa lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:48:34Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:15:14Z._
